@@ -1,4 +1,4 @@
-# NextGen Interiors - robots.txt
+# NextGen Architects - robots.txt
 # Allows all search engines to crawl the entire site
 
 User-agent: *

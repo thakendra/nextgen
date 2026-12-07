@@ -44,6 +44,19 @@ def fix_mojibake(text):
     return repaired if not _MOJIBAKE_HINT.search(repaired) else text
 
 
+_TYPO_FIXES = (
+    ('DESING', 'DESIGN'),
+    ('Desing', 'Design'),
+    ('COMMERICAL', 'COMMERCIAL'),
+    ('Commerical', 'Commercial'),
+    ('NEPLA', 'NEPAL'),
+    ('Nepla', 'Nepal'),
+    ('BHABARMAHAL', 'BABARMAHAL'),
+    ('Bhabarmahal', 'Babarmahal'),
+    ('archtects', 'Architects'),
+)
+
+
 def clean_text(text):
     """Repair encoding damage and normalise hand-entry punctuation."""
     if not text:
@@ -54,6 +67,8 @@ def clean_text(text):
     out = _SPACE_BEFORE_PUNCT.sub(r'\1', out)
     out = _COMMA_NO_SPACE.sub(', ', out)
     out = _MULTISPACE.sub(' ', out)
+    for bad, good in _TYPO_FIXES:
+        out = out.replace(bad, good)
     return out.strip()
 
 
