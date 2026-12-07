@@ -73,7 +73,7 @@ COMMON_TAIL = u'''  <!-- ===== COMMON TAIL (shared across all pages) ===== -->
             </a><!--/email_off-->
             <div class="cd-item">
               <div class="cd-icon">''' + PIN_SVG.replace('stroke-width="2"', 'stroke-width="1.8" width="17" height="17"') + u'''</div>
-              <div><span class="cd-label">Head Office</span><span class="cd-val">Baluwatar, Kathmandu</span></div>
+              <div><span class="cd-label">Head Office</span><span class="cd-val">Naxal 01, Kathmandu</span></div>
             </div>
           </div>
           <div class="service-locations rv">
@@ -120,7 +120,7 @@ COMMON_TAIL = u'''  <!-- ===== COMMON TAIL (shared across all pages) ===== -->
     <div class="sc-wrap">
       <div class="footer-inner">
         <div class="footer-logo"><img src="/logo/logo.png" class="logo-img" alt="NextGen Interiors" style="height:30px;"/></div>
-        <p class="footer-copy">&copy; 2025 NextGen Interiors &amp; Architects &middot; Baluwatar, Kathmandu, Nepal</p>
+        <p class="footer-copy">&copy; 2025 NextGen Interiors &amp; Architects &middot; Naxal 01, Kathmandu, Nepal</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/nextgen_interiors_architects?igsh=OGtuYjZhbmUzamgy" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.facebook.com/architectsandinteriorshouse" target="_blank" rel="noopener">Facebook</a>

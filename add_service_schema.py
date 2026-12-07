@@ -20,7 +20,7 @@ PROVIDER = {
     'name': 'NextGen Interiors & Architects',
     'url': SITE,
     'telephone': '+977-9849151220',
-    'locality': 'Baluwatar, Kathmandu',
+    'locality': 'Naxal 01, Kathmandu',
 }
 
 # name / serviceType come from the primary keyword each page is meant to own,
