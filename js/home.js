@@ -120,8 +120,8 @@
       if (!line1 || !line2) return;
 
       const lines = [
-        { el: line1, words: ['CRAFTING', 'VISIONS,'], accentWord: -1 },
-        { el: line2, words: ['BUILDING', 'DREAMS'],  accentWord: 1  }
+        { el: line1, words: ['ARCHITECTS', '&', 'INTERIOR'], accentWord: -1 },
+        { el: line2, words: ['DESIGNERS', 'IN', 'KATHMANDU'],  accentWord: 2  }
       ];
       const BASE = 0.25;
       const CHAR_STEP = 0.038;
